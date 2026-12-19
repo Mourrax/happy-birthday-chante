@@ -1,19 +1,46 @@
 @import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&display=swap');
-:root{color-scheme:dark;--ink:#f5f0e6;--muted:#a5afc1;--line:#ffffff21;--navy:#14233e}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#192943 0%,#090e18 45%,#050609 100%);color:var(--ink);font:16px/1.65 system-ui,sans-serif;min-height:100svh}main{max-width:680px;margin:auto;padding:32px 24px 48px;animation:enter .65s ease both}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:48px;gap:12px}.brand{font-size:10px;letter-spacing:.12em;word-spacing:.22em;text-transform:uppercase;font-weight:650}.step,.eyebrow{font-size:10px;letter-spacing:.15em;word-spacing:.22em;text-transform:uppercase;color:var(--muted)}.hero{text-align:center}h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.08;letter-spacing:-.035em;margin:14px 0 24px}h1{font-size:clamp(42px,9vw,72px)}h2{font-size:40px}p{color:var(--muted);margin:12px 0 24px}.photo{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);border-radius:3px;margin:28px 0}.button{display:block;width:100%;border:1px solid #f5f0e6;background:var(--ink);color:#101827;padding:16px 20px;font:600 14px system-ui;text-decoration:none;text-align:center;border-radius:3px;cursor:pointer;transition:background .2s,transform .2s}.button:hover:not(:disabled){background:#dce5f2;transform:translateY(-2px)}.button:disabled{background:#222833;color:#89909b;border-color:#ffffff12;cursor:default}.hint{font-size:12px;min-height:20px;margin:12px 0}.choices{display:grid;gap:14px;margin:34px 0}.choice{display:flex;align-items:center;gap:18px;padding:24px;background:linear-gradient(120deg,#162640,#101827);border:1px solid var(--line);color:var(--ink);text-decoration:none;border-radius:3px;text-align:left;transition:transform .2s,border-color .2s}.choice:hover{transform:translateY(-3px);border-color:#a5afc1}.choice svg{width:34px;height:34px;flex:none;stroke:currentColor;fill:none;stroke-width:1.3}.choice strong{font-family:Georgia,serif;font-size:24px;font-weight:400;display:block}.choice small{color:var(--muted);font-size:11px;letter-spacing:.12em;word-spacing:.2em;text-transform:uppercase}.arrow{margin-left:auto}.reveal{font-family:Georgia,serif;font-size:clamp(24px,5vw,34px);line-height:1.4;color:var(--ink)}.scheduler{border-top:1px solid var(--line);margin-top:40px;padding-top:30px}.calendar{width:100%;height:650px;border:0;background:#fff;border-radius:4px;color-scheme:light}.fallback{display:block;color:var(--ink);text-align:center;font-size:13px;margin-top:15px}footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;text-align:center;font-size:10px;letter-spacing:.10em;word-spacing:.2em;color:var(--muted);text-transform:uppercase}.progress{height:2px;background:var(--line);margin-top:12px}.progress span{display:block;height:100%;background:var(--muted);animation:fill 5s linear forwards}a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:5px}@keyframes fill{from{width:0}to{width:100%}}@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:420px){main{padding:24px 18px}header{margin-bottom:34px}.choice{padding:18px}.choice strong{font-size:21px}}
-/* Birthday typography */
-h1, h2, h3 {
-    font-family: 'Gaegu', cursive;
-    font-weight: 700;
-    letter-spacing: -0.025em;
-    line-height: 1.05;
+:root{color-scheme:dark;--ink:#f5f0e6;--muted:#a5afc1;--line:#ffffff21;--navy:#14233e}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#192943 0%,#090e18 45%,#050609 100%);color:var(--ink);font:16px/1.65 system-ui,sans-serif;min-height:100svh}
+main{max-width:680px;margin:auto;padding:32px 24px 48px;animation:enter .65s ease both}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:48px;gap:12px}
+.brand{font-size:10px;letter-spacing:.12em;word-spacing:.22em;text-transform:uppercase;font-weight:650}
+.step,.eyebrow{font-size:10px;letter-spacing:.15em;word-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.hero{text-align:center}
+h1,h2{font-family:Gaegu,'Comic Sans MS',cursive;font-weight:700;line-height:1.1;letter-spacing:-.025em;margin:14px 0 24px}
+h1{font-size:clamp(48px,10vw,84px)}
+h2{font-size:clamp(36px,7vw,48px)}
+p{color:var(--muted);margin:12px 0 24px}
+.photo{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);border-radius:3px;margin:28px 0}
+.button{display:block;width:100%;border:1px solid #f5f0e6;background:var(--ink);color:#101827;padding:16px 20px;font:700 25px/1.2 Gaegu,'Comic Sans MS',cursive;text-decoration:none;text-align:center;border-radius:3px;cursor:pointer;transition:background .2s,transform .2s}
+.button:hover:not(:disabled){background:#dce5f2;transform:translateY(-2px)}
+.button:disabled{background:#222833;color:#89909b;border-color:#ffffff12;cursor:default}
+.hint{font-size:12px;min-height:20px;margin:12px 0}
+.choices{display:grid;gap:14px;margin:34px 0}
+.choice{display:flex;align-items:center;gap:18px;padding:24px;background:linear-gradient(120deg,#162640,#101827);border:1px solid var(--line);color:var(--ink);text-decoration:none;border-radius:3px;text-align:left;transition:transform .2s,border-color .2s}
+.choice:hover{transform:translateY(-3px);border-color:#a5afc1}
+.choice svg{width:34px;height:34px;flex:none;stroke:currentColor;fill:none;stroke-width:1.3}
+.choice strong{font-family:Gaegu,'Comic Sans MS',cursive;font-size:30px;font-weight:700;display:block}
+.choice small{color:var(--muted);font-size:11px;letter-spacing:.12em;word-spacing:.2em;text-transform:uppercase}
+.arrow{margin-left:auto}
+.reveal{font-family:Gaegu,'Comic Sans MS',cursive;font-weight:700;font-size:clamp(28px,6vw,38px);line-height:1.4;color:var(--ink)}
+.scheduler{border-top:1px solid var(--line);margin-top:40px;padding-top:30px}
+.calendar{width:100%;height:650px;border:0;background:#fff;border-radius:4px;color-scheme:light}
+.fallback{display:block;color:var(--ink);text-align:center;font-size:13px;margin-top:15px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;text-align:center;font-size:10px;letter-spacing:.10em;word-spacing:.2em;color:var(--muted);text-transform:uppercase}
+.progress{height:2px;background:var(--line);margin-top:12px}
+.progress span{display:block;height:100%;background:var(--muted);animation:fill 5s linear forwards}
+a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:5px}
+@keyframes fill{from{width:0}
+to{width:100%}
 }
-
-h1 {
-    font-size: clamp(3rem, 9vw, 5.5rem);
+@keyframes enter{from{opacity:0;transform:translateY(8px)}
+to{opacity:1;transform:none}
 }
-
-.button {
-    font-family: 'Gaegu', cursive;
-    font-size: 1.5rem;
-    font-weight: 700;
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}
+}
+@media(max-width:420px){main{padding:24px 18px}
+header{margin-bottom:34px}
+.choice{padding:18px}
+.choice strong{font-size:26px}
 }
