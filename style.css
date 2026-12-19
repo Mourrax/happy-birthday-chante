@@ -29,7 +29,7 @@ p{color:var(--muted);margin:12px 0 24px}
 .fallback{display:block;color:var(--ink);text-align:center;font-size:13px;margin-top:15px}
 footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;text-align:center;font-size:10px;letter-spacing:.10em;word-spacing:.2em;color:var(--muted);text-transform:uppercase}
 .progress{height:2px;background:var(--line);margin-top:12px}
-.progress span{display:block;height:100%;background:var(--muted);animation:fill 5s linear forwards}
+.progress span{display:block;height:100%;background:var(--muted);animation:fill 2s linear forwards}
 a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:5px}
 @keyframes fill{from{width:0}
 to{width:100%}
